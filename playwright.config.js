@@ -13,6 +13,11 @@ import { defineConfig, devices } from '@playwright/test';
  * @see https://playwright.dev/docs/test-configuration
  */
 export default defineConfig({
+  use: {
+    screenshot: 'on',
+    video: 'on',
+    trace: 'on'
+  }
   testDir: './tests',
   /* Run tests in files in parallel */
   fullyParallel: true,
