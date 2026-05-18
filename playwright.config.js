@@ -17,7 +17,7 @@ export default defineConfig({
     screenshot: 'on',
     video: 'on',
     trace: 'on'
-  }
+  },
   testDir: './tests',
   /* Run tests in files in parallel */
   fullyParallel: true,
